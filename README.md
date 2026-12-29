@@ -6,6 +6,8 @@ A QA portfolio project focused on **Authentication & Login** testing for the Sau
 
 ## Project Overview
 
+> This is a self-directed practice assignment created for portfolio purposes.
+
 The goal of this project is to analyze the assignment requirements, design traceable test scenarios and test cases, execute tests, document observations and evidence, and automate selected regression checks.
 
 **Application under test:** https://www.saucedemo.com/
@@ -172,7 +174,7 @@ The repository includes a GitHub Actions workflow at `.github/workflows/playwrig
 
 The workflow is configured to run the Chromium automation suite on pushes and pull requests targeting `main`, and can also be started manually using `workflow_dispatch`. It uploads test reports and execution evidence as workflow artifacts.
 
-The workflow also includes a conditional GitHub Pages deployment for the Allure report after a successful run on `main`. GitHub Pages must be configured to use **GitHub Actions** as its deployment source. The first remote workflow run and report deployment should be verified after the repository is pushed to GitHub.
+The workflow also includes a conditional GitHub Pages deployment for the Allure report after a successful run on `main`. GitHub Pages must be configured to use **GitHub Actions** as its deployment source.
 
 ## Test Data
 
@@ -184,5 +186,4 @@ These are public training credentials only. Do not use personal or production cr
 
 - The assignment requirements are the source of truth for expected behavior.
 - Tests do not assume behavior that is not defined by the requirements.
-- The latest local automation result is not a claim that the GitHub Actions workflow has already passed; the first remote CI run is pending verification.
 - No defects are currently recorded in the manual Defect Log.
